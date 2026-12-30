@@ -691,3 +691,9 @@ footer {
     padding: 1rem;
   }
 }
+/* Vertical journey timeline and certification lists */
+.timeline { flex-direction: column; overflow: visible; gap: 1.25rem; scroll-snap-type: none; }
+.timeline-item { min-width: 0; }
+.timeline-item h3 { color: #c9d1d9; margin: 0 0 0.5rem; font-size: 1.05rem; }
+.timeline-item ul { margin: 0; padding-left: 1.2rem; line-height: 1.7; font-size: 0.9rem; }
+.cert-list { list-style: none; margin: 0; padding: 0; line-height: 1.8; font-size: 0.9rem; }
